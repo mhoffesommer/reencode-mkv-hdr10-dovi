@@ -1,4 +1,4 @@
-migrated to https://git.hoffesommer.com/open/reencode-mkv-hdr10-dovi
+migrated to https://git.ksl.cx/open/reencode-mkv-hdr10-dovi
 
 .
 
